@@ -1,4 +1,4 @@
-### MSG Audit Tool
+# MSG Audit Tool
 
 This is the implementation of a web-based software solution to faciliate the audit process according to ISO/IEC 25010. The software enables the consultant to manage audit projects, monitor the audit progress, and export project results on site at the customer's location.
 It was developed by students in cooperation with the industry partner msg within the AMOS course 2020 at FAU Erlangen-Nuremberg. 
