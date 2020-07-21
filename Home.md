@@ -19,5 +19,5 @@ All information are stored in a MySQL-Database using the following scheme:
 
 
 
-The JavaDocs for further development can be found [here](https://kexplx.github.io/msg-audit-tool/index.html)
+The JavaDocs for further development can be found [here](https://kexplx.github.io/msg-audit-tool/java-backend/JavaDocs/)
 
