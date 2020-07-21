@@ -21,3 +21,6 @@ All information are stored in a MySQL-Database using the following scheme:
 
 The JavaDocs for further development can be found [here](https://kexplx.github.io/msg-audit-tool/java-backend/JavaDocs/)
 
+Once the backend application is running a detailed description of all REST-endpoints can be found under:
+
+`http://localhost:8080/swagger-ui/index.html?configUrl=/v3/api-docs/swagger-config#/`
