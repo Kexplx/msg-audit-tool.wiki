@@ -3,7 +3,7 @@
 This is the implementation of a web-based software solution to faciliate the audit process according to ISO/IEC 25010. The software enables the consultant to manage audit projects, monitor the audit progress, and export project results on site at the customer's location.
 It was developed by students in cooperation with the industry partner msg within the AMOS course 2020 at FAU Erlangen-Nuremberg. 
 
-The software consists of 2 parts. A web-based frontend application using the Angular framework and a Java based backend application.
+The software consists of 2 parts. A web-based frontend application using the Angular framework and a Java based backend application accessible via a REST-API.
 
 
 
